@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shayesta's Cinema 🎬</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="theater-container">
+            <header class="theater-header">
+            <div class="marquee-lights"></div>
+            <h1 class="theater-name">🎬 Shayesta's Cinema 🍿</h1>
+            <p class="tagline">The Greatest Speech Experience!</p>
+            <div class="marquee-lights"></div>
+        </header>
+        <div class="screen-wrapper">
+            <div class="screen-frame">
+                <video class="movie-screen" controls >
+                    <source src="./media/movie.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+        <section class="movie-info">
+            <h3>🎥 Featured Movie</h3>
+            <p class="movie-description">
+                Experience the best speech about AI! 
+                Sit back, relax, and enjoy this amazing speech in our premium theater.
+            </p>
+        </section>
+        <div class="controls">
+            <button class="btn btn-primary" onclick="document.querySelector('video').play()">
+                ▶️ Play Again
+            </button>
+            <button class="btn btn-secondary" onclick="alert('Thanks for rating! ⭐⭐⭐⭐⭐')">
+                ⭐ Rate Movie
+            </button>
+            <button class="btn btn-accent" onclick="alert('🍿 Enjoy your popcorn!')">
+                🍿 Get Snacks
+            </button>
+        </div>
+
+        <footer class="theater-footer">
+            <p>© 2026 Shayesta's Cinema | All rights reserved. </p>
+        </footer>
+
+    </section>
+
+</body>
+</html>
